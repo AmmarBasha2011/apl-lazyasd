@@ -1,20 +1,20 @@
 {
-  "name": "lazyasd",
-  "package": "lazyasd",
-  "version": "1.0.0",
-  "title": "مكتبة lazyasd — مكتبة lazyasd للغة APL للغة APL",
-  "description": "مكتبة lazyasd للغة APL. كلمات عربية للغة APL تلف حزمة lazyasd.",
-  "entry": "lazyasd_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lazyasd"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lazyasd"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lazyasd"
+ "name": "lazyasd",
+ "package": "lazyasd",
+ "version": "1.0.0",
+ "title": "مكتبة lazyasd للغة APL",
+ "description": "مكتبة lazyasd للغة APL. كلمات عربية للغة APL تلف حزمة lazyasd.",
+ "entry": "lazyasd_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lazyasd"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lazyasd"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lazyasd"
 }
