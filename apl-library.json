@@ -3,7 +3,7 @@
  "package": "lazyasd",
  "version": "1.0.0",
  "title": "مكتبة lazyasd للغة APL",
- "description": "مكتبة lazyasd للغة APL. كلمات عربية للغة APL تلف حزمة lazyasd.",
+ "description": "تحميل الوحدات بكسل لتسريع الإقلاع بأسماء عربية: الوكلاء الخلفية ومحمّلاتها.",
  "entry": "lazyasd_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
